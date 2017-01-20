@@ -2,4 +2,4 @@ La idea és que pots triar un dels vaixells, cada un amb certes peculiaritats, i
 
 Per exemple, un vaixell podria tenir un moviment de 2 caselles (podent només "avançar", o sigui, tirar just endavant, endavant-dreta o endavant-esquerra però no tirar enrere).
 
-![Cosa](http://imgur.com/a/J3UjQ)
+![Cosa](http://imgur.com/uztD2iK)
